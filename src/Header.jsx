@@ -97,22 +97,11 @@ export default function Header() {
                                     exit={{ opacity: 0, y: -10 }}
                                     transition={{ duration: 0.2 }}
                                 >
-                  {menu.subs.map((sub, j) => (
-                    <li key={j}>
-                      {menu.title === "Accessories" ? (
-                        <a
-                          href={`${menu.link}/sub${j + 1}`}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          style={{ display: 'block', padding: '8px 12px', color: 'black', textDecoration: 'none', borderRadius: '4px' }}
-                        >
-                          {sub}
-                        </a>
-                      ) : (
-                        <SubItem to={`${menu.link}/sub${j + 1}`}>{sub}</SubItem>
-                      )}
-                    </li>
-                  ))}
+                                    {menu.subs.map((sub, j) => (
+                                        <li key={j}>
+                                            <SubItem to={`${menu.link}/sub${j + 1}`}>{sub}</SubItem>
+                                        </li>
+                                    ))}
                                 </SubMenu>
                             )}
                         </AnimatePresence>
