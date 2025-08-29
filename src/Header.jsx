@@ -2,6 +2,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import styled from "styled-components";
+import loveImg from "./assets/images/love.png";
 
 const HeaderWrap = styled.header`
   display: flex;
@@ -77,7 +78,7 @@ export default function Header() {
         <HeaderWrap>
       <Logo>
         <Link to="/" style={{ color: "black", textDecoration: "none" }}>
-          <img src="/images/love.png" alt="LOGO" style={{ height: "120px", verticalAlign: "middle" }} />
+         <img src={loveImg} alt="LOGO" style={{ height: "120px", verticalAlign: "middle" }} />
         </Link>
       </Logo>
 

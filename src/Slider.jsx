@@ -1,10 +1,12 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useState } from "react";
 import styled from "styled-components";
+import home2 from './assets/images/home2.jpg'
+import sea1 from './assets/images/sea1.jpg'
 
 const slides = [
-    "/images/home2.jpg",
-    "/images/sea1.jpg",
+   { id: 1, image: home2},
+   { id: 2, image: sea1}
     
 ];
 
@@ -39,8 +41,8 @@ export default function Slider() {
         <SlideWrapper>
             <AnimatePresence>
                 <SlideImage
-                    key={slides[index]}
-                    src={slides[index]}
+                    key={slides[index].id}
+                    src={slides[index].image}
                     alt={`slide-${index}`}
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
